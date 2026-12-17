@@ -42,3 +42,5 @@ the archived file. You can use the hash to check that a copy you download is the
 
 This is a working prototype built by one person. The same engine reads a second case (AI and personal-data law in
 Peru) with no case-specific code. That case is not published here.
+
+Second example with the same method, on personal data law in Peru: https://diegosardoncompras.github.io/peru-personal-data-duties/
